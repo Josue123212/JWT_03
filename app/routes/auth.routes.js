@@ -5,7 +5,7 @@ import { signup, signin } from "../controllers/auth.controller.js";
 import {
   checkDuplicateUsernameOrEmail,
   checkRolesExisted,
-} from "../middlewares/verifySignup.js";
+} from "../middlewares/verifySignUp.js";
 
 const router = express.Router();
 
